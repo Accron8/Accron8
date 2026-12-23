@@ -101,9 +101,9 @@ I'm interested in designing and developing real-world engineering solutions.
 
 ## 🌐 Connect With Me
 
-- 💻 GitHub: [@fot](https://github.com/fot)
-- 🔗 LinkedIn: [Connect With Me](https://www.linkedin.com/)
-- 📧 Email: YOUR_EMAIL
+- 💻 GitHub: [Accron8](https://github.com/Accron8)
+- 🔗 LinkedIn: [om kumar](https://www.linkedin.com/in/om-kumar-a13b9341b/)
+- 📧 Email:omkr082@gmail.com
 
 ---
 
