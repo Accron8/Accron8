@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 Hi, I'm FOT!
+# 👋 Hi, I'm OM KUMAR!
 
 ### 🎓 4th Year ECE Student | Embedded Systems | Hardware Engineering
 ### ⚡ Electronics Enthusiast | PCB Design | IoT Explorer
